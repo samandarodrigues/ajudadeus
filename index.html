@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TaNaFeira — Conectando quem produz a quem consome</title>
+
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  integrity="sha512-M9k8AwcL6qvXhV4sEvQszOrV8LG3K1Wz2LRvHk0boUln7EhH+nUf0sgcHYFzFrT3EO6QWdp0HDH+STFz2VtY3Q=="
+  crossorigin="anonymous"
+  referrerpolicy="no-referrer"
+/>
+
+<link rel="stylesheet" href="C:\Users\Serafim\OneDrive\Desktop\vsf\css\style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+  <div class="brand">
+
+    <div class="logo">
+      <img src="D:\IMG-20251019-WA0032 (1).jpg" alt="Logo TaNaFeira" class="logo-img">
+    </div>
+    <div>
+      <div style="font-weight:700">TaNaFeira</div>
+      <div style="font-size:12px;opacity:.9">Conectando quem produz a quem consome</div>
+    </div>
+  </div>
+
+    <nav aria-label="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#func">Funcionalidades</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre" class="hero" role="banner">
+  <div class="hero-inner" data-reveal>
+    <h1>Chegou, comprou, levou — direto da roça para a sua mesa</h1>
+    <p>TaNaFeira conecta produtores rurais de Paulistana - PI e cidades vizinhas a compradores locais. Anuncie com áudio, fotos e localização. Facilite vendas e fortaleça a economia da região.</p>
+    <div class="cta-row">
+      <button class="btn" onclick="entrar('vendedor')"><i class="fas fa-tractor" style="margin-right:8px"></i>Sou Vendedor</button>
+      <button class="btn secondary" onclick="entrar('comprador')"><i class="fas fa-shopping-basket" style="margin-right:8px"></i>Sou Comprador</button>
+    </div>
+  </div>
+</section>
+
+  <section class="intro" aria-labelledby="sobre">
+    <div class="card" data-reveal>
+      <div class="icon"><i class="fas fa-phone" style="font-size:20px"></i></div>
+      <h3>Cadastro rápido</h3>
+      <p>Cadastro simples com telefone/localidade — pensado em produtores com pouca experiência em internet.</p>
+    </div>
+
+    <div class="card" data-reveal>
+      <div class="icon"><i class="fas fa-microphone" style="font-size:20px"></i></div>
+      <h3>Áudio nas descrições</h3>
+      <p>Gravações de voz para anunciar produtos — mais acessível para quem prefere falar a escrever.</p>
+    </div>
+
+    <div class="card" data-reveal>
+      <div class="icon"><i class="fas fa-map-marker-alt" style="font-size:20px"></i></div>
+      <h3>Foco regional</h3>
+      <p>Priorizamos Paulistana-PI e cidades vizinhas — fortaleça a economia local e reduza distâncias.</p>
+    </div>
+  </section>
+
+  <h2 class="section-title" id="galeria">Galeria: Amostras reais</h2>
+<section class="gallery" aria-label="imagens da feira e produtos" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; max-width:1100px; margin:12px auto; padding:12px 20px;">
+  <figure class="gal-item" tabindex="0">
+    <img src="https://www.pi.gov.br/wp-content/uploads/2025/04/quitanda-dialogos.jpeg" alt="Feira local com barracas e frutas" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Feira local</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQprMjm7gKe6WNetZMcEviTHgGmZq8goVUKlA&s" alt="Verduras e ovos frescos" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Verduras & Ovos</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://cidadesnanet.com/news/wp-content/uploads/2025/06/batch_IMG_8124-1.jpg" alt="Produtor rural carregando cestas" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Produtores locais</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://agenciagov.ebc.com.br/noticias/202404/governo-federal-lanca-programa-terra-da-gente/@@download/image/Agricultor.jpg" alt="Agricultor no campo" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Da terra</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://guiadacozinha.com.br/wp-content/uploads/2020/01/escolher-verduras.jpg" alt="Cestas com legumes variados" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Legumes frescos</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiQcQ5IOEtNzXIvLwQismiIxXRSCQ6WFg9Fg&s" alt="Vendedora sorrindo na feira" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Vendedores</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://cdn.awsli.com.br/1550/1550750/produto/308405538/cesta_presenta_tabua_de_queijos2-8ygt75n6s5.png" alt="Produtos artesanais e queijos locais" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Queijos & Artesanato</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRetBXXrS-KiGa6KVPlA9diYGGBqch_By1WMQ&s" alt="Caminho rural ao amanhecer" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Paisagem rural</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrWUhZJV08bSgu819BfDCwLTjapblPPPQJlA&s" alt="Potes de mel artesanal" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Mel artesanal</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaN8ZDHgG4UdjEwg70z_B3CBe0bHySeR_oAw&s" alt="Cestos com frutas tropicais" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Frutas tropicais</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq7_XwLjECRtEeTvAtxsRx6SqMCfHqil4kMw&s" alt="Sacos de farinha e grãos" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Farinha & Grãos</figcaption>
+  </figure>
+
+  <figure class="gal-item" tabindex="0">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRczTLcDx88Osdh2eZh50e-HsXHHBdPZyvhKw&s" alt="Pães e bolos caseiros" style="width:100%; height:200px; object-fit:cover; border-radius:12px;">
+    <figcaption class="gal-caption">Pães & Bolos</figcaption>
+  </figure>
+
+</section>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="close" aria-label="fechar" id="lbClose"><i class="fas fa-times"></i></button>
+  <button class="prev" aria-label="anterior" onclick="prevImage()"><i class="fas fa-chevron-left"></i></button>
+  <img id="lbImage" alt="">
+  <button class="next" aria-label="próximo" onclick="nextImage()"><i class="fas fa-chevron-right"></i></button>
+  <div class="meta" id="lbMeta"></div>
+</div>
+
+  <h2 class="section-title" id="func">Funcionalidades Principais</h2>
+  <section class="intro" style="margin-top:6px">
+    <div class="card" data-reveal>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="icon"><i class="fas fa-clipboard-list"></i></div>
+        <div>
+          <h3>Gerencie anúncios</h3>
+          <p>Adicione, edite e exclua produtos com fotos, preço, quantidade e local de retirada.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-reveal>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="icon"><i class="fas fa-headphones"></i></div>
+        <div>
+          <h3>Descrição por áudio</h3>
+          <p>Grave mensagens para descrever produtos — ideal para produtores que preferem falar.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" data-reveal>
+      <div style="display:flex;align-items:center;gap:12px">
+        <div class="icon"><i class="fas fa-hand-holding-heart"></i></div>
+        <div>
+          <h3>Negociação direta</h3>
+          <p>Comprador e vendedor combinam retirada/entrega diretamente, sem intermediários.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="carousel-container" aria-label="Equipe TaNaFeira">
+  <h2 class="section-title" id="equipe">Nossa Equipe</h2>
+  <button class="carousel-btn prev"><i class="fas fa-chevron-left"></i></button>
+  
+  <div class="carousel-inner">
+    <div class="carousel-track">
+        
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" alt="Ana Beatriz">
+          </div>
+          <div class="member-info">
+            <h3>Ana Beatriz</h3>
+            <p class="role">Design & Identidade Visual</p>
+            <p class="details">Responsável pelo visual e identidade do TaNaFeira.</p>
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" alt="João Carlos">
+          </div>
+          <div class="member-info">
+            <h3>João Carlos</h3>
+            <p class="role">Front-end Developer</p>
+            <p class="details">Constrói a interface e as animações do site.</p>
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" alt="Julia Adrielly">
+          </div>
+          <div class="member-info">
+            <h3>Julia Adrielly</h3>
+            <p class="role">UX Research</p>
+            <p class="details">Analisa a experiência de produtores e compradores.</p>
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" alt="Lavínia Tiffany">
+          </div>
+          <div class="member-info">
+            <h3>Lavínia Tiffany</h3>
+            <p class="role">Gestão de Conteúdo</p>
+            <p class="details">Cuida dos textos e mensagens do projeto.</p>
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" alt="Mikael">
+          </div>
+          <div class="member-info">
+            <h3>Mikael</h3>
+            <p class="role">Back-end Developer</p>
+            <p class="details">Cria a lógica e funcionalidades do sistema.</p>
+          </div>
+        </div>
+
+        <div class="member-card">
+          <div class="member-photo">
+            <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" alt="Samanda">
+          </div>
+          <div class="member-info">
+            <h3>Samanda</h3>
+            <p class="role">Marketing & Divulgação</p>
+            <p class="details">Divulga o projeto e cria conexões com o público.</p>
+          </div>
+        </div>
+
+       </div>
+    </div>
+  
+  <button class="carousel-btn next"><i class="fas fa-chevron-right"></i></button>
+</section>
+
+<section class="faq-section" id="duvidas" aria-label="principais dúvidas">
+  <h2 class="section-title">Principais Dúvidas</h2>
+  <div class="faq-container">
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <i class="fas fa-question-circle"></i>
+        Como posso anunciar meus produtos na TaNaFeira?
+        <i class="fas fa-chevron-down icon"></i>
+      </button>
+      <div class="faq-answer">
+        <p>É simples! Clique em “Sou Vendedor”, cadastre-se com seu telefone e localidade, e já poderá criar anúncios com fotos e áudio das descrições.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <i class="fas fa-shopping-basket"></i>
+        É possível comprar direto do produtor?
+        <i class="fas fa-chevron-down icon"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Sim! Você pode ver o telefone e a localização do produtor e combinar a entrega diretamente com ele — sem intermediários.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <i class="fas fa-volume-up"></i>
+        Posso gravar um áudio em vez de digitar a descrição?
+        <i class="fas fa-chevron-down icon"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Claro! Nosso sistema foi feito para isso. Basta tocar no ícone de microfone na hora de criar o anúncio e gravar sua mensagem.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <i class="fas fa-map-marker-alt"></i>
+        A plataforma funciona apenas em Paulistana?
+        <i class="fas fa-chevron-down icon"></i>
+      </button>
+      <div class="faq-answer">
+        <p>A TaNaFeira prioriza Paulistana-PI e cidades vizinhas, mas qualquer produtor ou comprador da região pode participar.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <footer id="contato" aria-labelledby="contato">
+  <div class="footer-inner">
+
+    <div class="footer-col">
+      <div class="footer-logo">TaNaFeira</div>
+      <p class="credits">Projeto acadêmico — IFPI Campus Paulistana</p>
+      <p class="rights">Docente responsável: Maila de Lima Claro</p>
+    </div>
+
+    <div class="footer-col">
+      <h4><i class="fas fa-envelope"></i> Contato</h4>
+      <p><a href="mailto:contato@tanafeira.com">contato@tanafeira.com</a></p>
+      <div class="social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4><i class="fas fa-handshake"></i> Patrocínios</h4>
+      <ul class="team-list">
+        <li>IFPI — Campus Paulistana</li>
+        <li>Prefeitura Municipal de Paulistana</li>
+        <li>Secretaria de Agricultura</li>
+        <li>Comércio Local & Parceiros Rurais</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 TaNaFeira · Todos os direitos reservados ©</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="close" aria-label="fechar" id="lbClose"><i class="fas fa-times"></i></button>
+  <button class="prev" aria-label="anterior" onclick="prevImage()"><i class="fas fa-chevron-left"></i></button>
+  <img id="lbImage" alt="">
+  <button class="next" aria-label="próximo" onclick="nextImage()"><i class="fas fa-chevron-right"></i></button>
+  <div class="meta" id="lbMeta"></div>
+</div>
+
+  <script src="C:\Users\Serafim\OneDrive\Desktop\vsf\js\script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TaNaFeira — Painel do Vendedor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="C:\Users\Serafim\OneDrive\Desktop\vsf\css\telainicia-vend.css">
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="logo"><i class="fas fa-tractor"></i><span>TaNaFeira</span></div>
+    <nav>
+      <a href="#" class="active"><i class="fas fa-home"></i><span>Início</span></a>
+      <a href="#"><i class="fas fa-box"></i><span>Meus Produtos</span></a>
+      <a href="#"><i class="fas fa-plus-circle"></i><span>Novo Anúncio</span></a>
+      <a href="#"><i class="fas fa-chart-line"></i><span>Minhas Vendas</span></a>
+      <a href="#"><i class="fas fa-cog"></i><span>Configurações</span></a>
+      <a href="index.html"><i class="fas fa-sign-out-alt"></i><span>Sair</span></a>
+    </nav>
+  </aside>
+
+  <div class="main">
+    <header>
+      <div style="display:flex; align-items:center;">
+        <i class="fas fa-bars toggle-menu" id="menuToggle"></i>
+        <h1>Painel do Vendedor</h1>
+      </div>
+      <div class="user-info">
+        <i class="fas fa-moon" id="themeToggle"></i>
+        <i class="fas fa-bell"></i>
+        <div class="avatar">
+          <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" alt="Vendedor">
+        </div>
+      </div>
+    </header>
+
+    <div class="content">
+      <div class="cards">
+        <div class="card"><h3>Total de Produtos</h3><p>24</p></div>
+        <div class="card"><h3>Vendas Realizadas</h3><p>58</p></div>
+        <div class="card"><h3>Em Estoque</h3><p>120 unid.</p></div>
+        <div class="card"><h3>Lucro Estimado</h3><p>R$ 4.250</p></div>
+      </div>
+
+      <button class="new-btn"><i class="fas fa-plus"></i>Novo Anúncio</button>
+
+      <div class="product-list">
+        <h2 style="margin: 26px 0 16px; color: var(--verde-esc);">Meus Produtos</h2>
+
+        <div class="product">
+          <div class="info">
+            <img src="https://cdn.awsli.com.br/1550/1550750/produto/308405538/cesta_presenta_tabua_de_queijos2-8ygt75n6s5.png" alt="Queijo artesanal">
+            <div><h4>Queijo artesanal</h4><span>R$ 25,00 / unidade</span></div>
+          </div>
+          <div class="actions"><i class="fas fa-edit"></i><i class="fas fa-trash"></i></div>
+        </div>
+
+        <div class="product">
+          <div class="info">
+            <img src="https://guiadacozinha.com.br/wp-content/uploads/2020/01/escolher-verduras.jpg" alt="Verduras frescas">
+            <div><h4>Verduras frescas</h4><span>R$ 6,00 / maço</span></div>
+          </div>
+          <div class="actions"><i class="fas fa-edit"></i><i class="fas fa-trash"></i></div>
+        </div>
+
+        <div class="product">
+          <div class="info">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrWUhZJV08bSgu819BfDCwLTjapblPPPQJlA&s" alt="Mel artesanal">
+            <div><h4>Mel artesanal</h4><span>R$ 30,00 / pote</span></div>
+          </div>
+          <div class="actions"><i class="fas fa-edit"></i><i class="fas fa-trash"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="C:\Users\Serafim\OneDrive\Desktop\vsf\js\telainicia-vend.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TaNaFeira — Login / Cadastro Vendedor</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="C:\Users\Serafim\OneDrive\Desktop\vsf\css\vendedor.css">
+</head>
+
+<body>
+  <div class="auth-container">
+    <div class="form-side">
+      <h2 id="form-title">
+        <i class="fa-solid fa-seedling" style="color: var(--verde-claro); margin-right: 8px;"></i>
+        Login Vendedor
+      </h2>
+      <p class="subtitle" id="form-subtitle">Entre com e-mail ou telefone</p>
+
+      <form id="login-form">
+        <input type="text" placeholder="E-mail ou Telefone" required>
+        <input type="password" placeholder="Senha" required>
+        <button type="submit"><i class="fas fa-sign-in-alt"></i> Entrar</button>
+      </form>
+
+      <form id="signup-form" style="display:none;">
+        <input type="text" placeholder="Nome completo" required>
+        <input type="email" placeholder="E-mail" required>
+        <input type="tel" placeholder="Telefone" required>
+        <input type="password" placeholder="Senha" required>
+        <input type="text" placeholder="Cidade / Local" required>
+        <input type="text" placeholder="Endereço / Bairro" required>
+        <input type="text" placeholder="CPF / CNPJ" required>
+        <select required>
+          <option value="" disabled selected>Tipo de produto</option>
+          <option>Hortaliças</option>
+          <option>Frutas</option>
+          <option>Grãos</option>
+          <option>Produtos artesanais</option>
+          <option>Outros</option>
+        </select>
+        <button type="submit"><i class="fas fa-user-plus"></i> Cadastrar</button>
+      </form>
+
+      <p class="toggle-text">
+        <span id="toggle-message">Ainda não tem conta?</span>
+        <button id="toggle-button">Cadastrar</button>
+      </p>
+    </div>
+
+    <!-- VISUAL SIDE -->
+    <div class="visual-side">
+      <div class="brand-content">
+        <div class="brand-icon">
+          <i class="fa-solid fa-leaf"></i>
+        </div>
+        <h1>TaNaFeira</h1>
+        <p>Conectando produtores locais e clientes com transparência, confiança e praticidade, fortalecendo a economia regional e o consumo sustentável.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="C:\Users\Serafim\OneDrive\Desktop\vsf\js\vendedor.js"></script>
+</body>
+</html>

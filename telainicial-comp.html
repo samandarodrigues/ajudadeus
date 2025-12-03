@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TaNaFeira — Painel do Comprador</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="C:\Users\Serafim\OneDrive\Desktop\vsf\css\telainicia-comp.css">
+</head>
+
+<body>
+  <aside class="sidebar" id="sidebar">
+    <div class="logo"><i class="fas fa-leaf"></i><span>TaNaFeira</span></div>
+    <nav>
+      <a href="#" class="active"><i class="fas fa-home"></i><span>Início</span></a>
+      <a href="#"><i class="fas fa-shopping-basket"></i><span>Meus Pedidos</span></a>
+      <a href="#"><i class="fas fa-heart"></i><span>Favoritos</span></a>
+      <a href="#"><i class="fas fa-map-marker-alt"></i><span>Feiras Próximas</span></a>
+      <a href="#"><i class="fas fa-user-cog"></i><span>Perfil</span></a>
+      <a href="index.html"><i class="fas fa-sign-out-alt"></i><span>Sair</span></a>
+    </nav>
+  </aside>
+
+  <div class="main">
+    <header>
+      <div style="display:flex; align-items:center;">
+        <i class="fas fa-bars toggle-menu" id="menuToggle"></i>
+        <h1><i class="fas fa-store"></i> Painel do Comprador</h1>
+      </div>
+      <div class="user-info">
+        <i class="fas fa-moon" id="themeToggle"></i>
+        <i class="fas fa-bell"></i>
+        <div class="avatar">
+          <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" alt="Comprador">
+        </div>
+      </div>
+    </header>
+
+    <div class="content">
+      <div class="cards">
+        <div class="card"><h3>Pedidos Feitos</h3><p>12</p></div>
+        <div class="card"><h3>Em Andamento</h3><p>3</p></div>
+        <div class="card"><h3>Favoritos</h3><p>18</p></div>
+        <div class="card"><h3>Total Gasto</h3><p>R$ 920</p></div>
+      </div>
+
+      <h2><i class="fas fa-star"></i> Produtos em Destaque</h2>
+      <div class="products">
+        <div class="product-card">
+          <img src="https://guiadacozinha.com.br/wp-content/uploads/2020/01/escolher-verduras.jpg" alt="Verduras">
+          <div class="product-info">
+            <h4>Verduras frescas</h4>
+            <span>R$ 6,00 / maço</span>
+            <button class="buy-btn"><i class="fas fa-cart-plus"></i> Comprar</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://cdn.awsli.com.br/1550/1550750/produto/308405538/cesta_presenta_tabua_de_queijos2-8ygt75n6s5.png" alt="Queijo artesanal">
+          <div class="product-info">
+            <h4>Queijo artesanal</h4>
+            <span>R$ 25,00 / unidade</span>
+            <button class="buy-btn"><i class="fas fa-cart-plus"></i> Comprar</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrWUhZJV08bSgu819BfDCwLTjapblPPPQJlA&s" alt="Mel artesanal">
+          <div class="product-info">
+            <h4>Mel artesanal</h4>
+            <span>R$ 30,00 / pote</span>
+            <button class="buy-btn"><i class="fas fa-cart-plus"></i> Comprar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="C:\Users\Serafim\OneDrive\Desktop\vsf\js\telainicia-comp.js"></script>
+</body>
+</html>
